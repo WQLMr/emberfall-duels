@@ -1,5 +1,11 @@
 # Emberfall Duels
 
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/WQLMr/emberfall-duels/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/WQLMr/emberfall-duels/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
+Entered in the [make.fun](https://make.fun) "Make the best card game" bounty.
+
 An original card battler for the make.fun "Make the best card game" bounty.
 You and a rival hero start at 20 health. Ember (your energy) grows by 1 each
 turn; spend it on minions and spells from four suits — Ember ▲, Tide ●,
