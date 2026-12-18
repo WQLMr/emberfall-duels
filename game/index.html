@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a card battler</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">▲</div>
+      <div>
+        <h1>EMBERFALL</h1>
+        <p>DUELS</p>
+      </div>
+    </div>
+    <section id="enemy-hero" class="hero-panel rival"></section>
+    <div class="versus"><span></span>VS<span></span></div>
+    <section id="player-hero" class="hero-panel you"></section>
+    <div id="turn-banner"></div>
+    <button id="end-turn" type="button">End Turn <kbd>Space</kbd></button>
+    <div id="log" aria-live="polite"></div>
+    <p class="hint">Click a glowing card to play it. Click a ready minion, then a target. Keys <kbd>1</kbd>–<kbd>8</kbd> pick cards, <kbd>Esc</kbd> cancels.</p>
+  </aside>
+  <main id="table">
+    <section class="row hand-row enemy-hand-row">
+      <div class="row-label">Rival hand</div>
+      <div id="enemy-hand" class="hand"></div>
+    </section>
+    <section class="row board-row">
+      <div class="row-label">Rival board</div>
+      <div id="enemy-board" class="board"></div>
+    </section>
+    <div id="message"></div>
+    <section class="row board-row">
+      <div class="row-label">Your board</div>
+      <div id="player-board" class="board"></div>
+    </section>
+    <section class="row hand-row player-hand-row">
+      <div class="row-label">Your hand</div>
+      <div id="player-hand" class="hand"></div>
+    </section>
+  </main>
+</div>
+<div id="overlay"></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
